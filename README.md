@@ -11,6 +11,7 @@ NumPy et Matplotlib.
 | 1 | Échantillonnage et quantification d'une image | [`exercice1/exercice1.ipynb`](exercice1/exercice1.ipynb) |
 | 2 | Types d'images : couleur, niveaux de gris, binaire, canaux RGB | [`exercice2/exercice2.ipynb`](exercice2/exercice2.ipynb) |
 | 3 | Canal alpha (RGBA) et composition sur fond coloré | [`exercice3/exercice3.ipynb`](exercice3/exercice3.ipynb) |
+| 4 | Influence du contraste sur l'image et son histogramme | [`exercice4/exercice4.ipynb`](exercice4/exercice4.ipynb) |
 
 ### Échantillonnage et quantification
 
@@ -23,6 +24,10 @@ NumPy et Matplotlib.
 ### Canal alpha
 
 ![Canal alpha](exercice3/figures/resultat_exercice3.png)
+
+### Histogramme et contraste
+
+![Histogramme et contraste](exercice4/figures/resultat_exercice4.png)
 
 ## Structure
 
