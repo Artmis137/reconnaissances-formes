@@ -10,6 +10,7 @@ NumPy et Matplotlib.
 |---|---|---|
 | 1 | Échantillonnage et quantification d'une image | [`exercice1/exercice1.ipynb`](exercice1/exercice1.ipynb) |
 | 2 | Types d'images : couleur, niveaux de gris, binaire, canaux RGB | [`exercice2/exercice2.ipynb`](exercice2/exercice2.ipynb) |
+| 3 | Canal alpha (RGBA) et composition sur fond coloré | [`exercice3/exercice3.ipynb`](exercice3/exercice3.ipynb) |
 
 ### Échantillonnage et quantification
 
@@ -18,6 +19,10 @@ NumPy et Matplotlib.
 ### Types d'images
 
 ![Types d'images](exercice2/figures/resultat_exercice2.png)
+
+### Canal alpha
+
+![Canal alpha](exercice3/figures/resultat_exercice3.png)
 
 ## Structure
 
