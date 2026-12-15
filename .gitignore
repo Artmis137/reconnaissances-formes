@@ -6,7 +6,8 @@ __pycache__/
 
 # Fichiers personnels (révision, compréhension, énoncés)
 notes/
-excercie*.png
+/excercie*.png
+/exercice*.png
 enonces/
 
 # Artefacts LaTeX

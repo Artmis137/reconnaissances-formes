@@ -9,16 +9,23 @@ NumPy et Matplotlib.
 | Exercice | Sujet | Notebook |
 |---|---|---|
 | 1 | Échantillonnage et quantification d'une image | [`exercice1/exercice1.ipynb`](exercice1/exercice1.ipynb) |
+| 2 | Types d'images : couleur, niveaux de gris, binaire, canaux RGB | [`exercice2/exercice2.ipynb`](exercice2/exercice2.ipynb) |
+
+### Échantillonnage et quantification
 
 ![Échantillonnage et quantification](exercice1/figures/resultat_exercice1.png)
+
+### Types d'images
+
+![Types d'images](exercice2/figures/resultat_exercice2.png)
 
 ## Structure
 
 ```
 .
 ├── images/          Images d'entrée utilisées par les exercices
-├── exercice1/
-│   ├── exercice1.ipynb
+├── exerciceN/
+│   ├── exerciceN.ipynb
 │   └── figures/     Figures produites par le notebook
 ├── pyproject.toml   Dépendances du projet
 └── uv.lock          Versions figées des dépendances
