@@ -4,6 +4,9 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 
+# Configuration d'éditeur
+.vscode/
+
 # Fichiers personnels (révision, compréhension, énoncés)
 notes/
 /excercie*.png

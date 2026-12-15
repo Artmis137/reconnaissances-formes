@@ -12,6 +12,7 @@ NumPy et Matplotlib.
 | 2 | Types d'images : couleur, niveaux de gris, binaire, canaux RGB | [`exercice2/exercice2.ipynb`](exercice2/exercice2.ipynb) |
 | 3 | Canal alpha (RGBA) et composition sur fond coloré | [`exercice3/exercice3.ipynb`](exercice3/exercice3.ipynb) |
 | 4 | Influence du contraste sur l'image et son histogramme | [`exercice4/exercice4.ipynb`](exercice4/exercice4.ipynb) |
+| 5 | Transformations géométriques : translation, rotation, réduction | [`exercice5/exercice5.ipynb`](exercice5/exercice5.ipynb) |
 
 ### Échantillonnage et quantification
 
@@ -28,6 +29,10 @@ NumPy et Matplotlib.
 ### Histogramme et contraste
 
 ![Histogramme et contraste](exercice4/figures/resultat_exercice4.png)
+
+### Transformations géométriques
+
+![Transformations géométriques](exercice5/figures/resultat_exercice5.png)
 
 ## Structure
 
