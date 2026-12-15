@@ -1,0 +1,51 @@
+# Reconnaissance des formes
+
+Travaux pratiques du module *Reconnaissance des formes* (Master 1 MLSD) :
+traitement d'images et reconnaissance de formes en Python avec OpenCV,
+NumPy et Matplotlib.
+
+## Contenu
+
+| Exercice | Sujet | Notebook |
+|---|---|---|
+| 1 | Échantillonnage et quantification d'une image | [`exercice1/exercice1.ipynb`](exercice1/exercice1.ipynb) |
+
+![Échantillonnage et quantification](exercice1/figures/resultat_exercice1.png)
+
+## Structure
+
+```
+.
+├── images/          Images d'entrée utilisées par les exercices
+├── exercice1/
+│   ├── exercice1.ipynb
+│   └── figures/     Figures produites par le notebook
+├── pyproject.toml   Dépendances du projet
+└── uv.lock          Versions figées des dépendances
+```
+
+## Installation
+
+Le projet utilise [uv](https://docs.astral.sh/uv/) et Python ≥ 3.12.
+
+```bash
+git clone https://github.com/Artmis137/reconnaissances-formes.git
+cd reconnaissances-formes
+uv sync
+```
+
+## Utilisation
+
+```bash
+uv run jupyter lab
+```
+
+Ouvrir ensuite le notebook de l'exercice et exécuter les cellules dans
+l'ordre. Les chemins sont relatifs au dossier du notebook.
+
+## Dépendances principales
+
+- OpenCV : lecture et redimensionnement des images
+- NumPy : calcul matriciel
+- Matplotlib : affichage
+- JupyterLab : exécution des notebooks (dépendance de développement)
