@@ -71,3 +71,5 @@ l'ordre. Les chemins sont relatifs au dossier du notebook.
 - NumPy : calcul matriciel
 - Matplotlib : affichage
 - JupyterLab : exécution des notebooks (dépendance de développement)
+
+Author : Mamadou NIMAGA. 
